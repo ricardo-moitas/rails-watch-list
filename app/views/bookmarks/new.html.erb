@@ -1,7 +1,21 @@
-<h3>Add a new bookmark</h3>
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-6">
 
-<%= simple_form_for([@list, @bookmark]) do |f| %>
-  <%= f.association :movie, collection: Movie.all, label: "Choose a movie" %>
-  <%= f.input :comment, label: "Your comment" %>
-  <%= f.button :submit, "Add Bookmark", class: "btn btn-primary" %>
-<% end %>
+      <div class="card p-4 shadow-sm">
+        <h3 class="mb-4 text-dark fw-bold">Add a new bookmark</h3>
+
+        <%= simple_form_for([@list, @bookmark]) do |f| %>
+          <%= f.association :movie, collection: Movie.all, label: "Choose a movie", input_html: { class: "w-100 mb-3" } %>
+          <%= f.input :comment, label: "Your comment", input_html: { class: "w-100 mb-4" } %>
+
+          <div class="d-flex gap-2">
+            <%= f.button :submit, "Add Bookmark", class: "btn btn-primary shadow-sm" %>
+            <%= link_to "Cancel", list_path(@list), class: "btn btn-light border" %>
+          </div>
+        <% end %>
+      </div>
+
+    </div>
+  </div>
+</div>

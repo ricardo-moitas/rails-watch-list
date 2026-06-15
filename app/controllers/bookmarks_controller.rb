@@ -1,5 +1,5 @@
 class BookmarksController < ApplicationController
-    def new
+  def new
     @list = List.find(params[:list_id])
     @bookmark = Bookmark.new
   end
@@ -10,6 +10,7 @@ class BookmarksController < ApplicationController
     if @bookmark.save
       redirect_to list_path(@list)
     else
+      @bookmarks = @list.bookmarks
       render "lists/show", status: :unprocessable_content
     end
   end

@@ -1,8 +1,21 @@
-<h1>Create a New List</h1>
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-6">
 
-<%= simple_form_for @list do |f| %>
-  <%= f.input :name, label: "List Name" %>
-  <%= f.button :submit, "Create", class: "btn btn-primary" %>
-<% end %>
+      <div class="card p-4 shadow-sm">
+        <h1 class="h3 mb-4 text-dark fw-bold">Create a New List</h1>
 
-<%= link_to "Back", lists_path, class: "btn btn-secondary mt-3" %>
+        <%= simple_form_for @list do |f| %>
+          <%= f.input :name, label: "List Name", input_html: { class: "w-100 mb-4" } %>
+          <%= f.input :img_url, label: "Img URL", input_html: { class: "w-100 mb-4" } %>
+
+          <div class="d-flex gap-2">
+            <%= f.button :submit, "Create List", class: "btn btn-primary shadow-sm" %>
+            <%= link_to "Cancel", lists_path, class: "btn btn-light border" %>
+          </div>
+        <% end %>
+      </div>
+
+    </div>
+  </div>
+</div>
