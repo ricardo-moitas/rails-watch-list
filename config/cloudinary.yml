@@ -1,0 +1,10 @@
+development:
+  cloud_name: "dxqvtsznl"
+  api_key: "441181791851563"
+  api_secret: "Mdih1CvTD-sfZBtKrTseyJjlE7k"
+  enhance_image_tag: true
+  static_file_support: false
+production:
+  cloud_name: "dxqvtsznl"
+  api_key: "441181791851563"
+  api_secret: "Mdih1CvTD-sfZBtKrTseyJjlE7k"

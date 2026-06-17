@@ -7,7 +7,7 @@
 
         <%= simple_form_for @list do |f| %>
           <%= f.input :name, label: "List Name", input_html: { class: "w-100 mb-4" } %>
-          <%= f.input :img_url, label: "Img URL", input_html: { class: "w-100 mb-4" } %>
+          <%= f.input :photo, as: :file, label: "Upload Cover Photo", input_html: { class: "w-100 mb-4" } %>
 
           <div class="d-flex gap-2">
             <%= f.button :submit, "Create List", class: "btn btn-primary shadow-sm" %>
